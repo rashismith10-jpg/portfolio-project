@@ -1,1 +1,1 @@
-This Jupyter Notebook presents a comprehensive data analysis project, including data preprocessing, visualization, and statistical insights. It is part of a coursework submission for my coding for business analytics module and present the cleaned and visualised data relating to socail media trends from different metrics. 
+
